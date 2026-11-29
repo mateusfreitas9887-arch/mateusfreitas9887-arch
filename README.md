@@ -151,9 +151,17 @@ Projeto de assistente voltado para auxiliar pessoas que pretendem viajar, oferec
 
 ## 🌐 Conecte-se comigo
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-freitas-145448445)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mateusfreitas9887-arch)
 
+</div>
+
 ---
+
+
 
 <div align="center">
 
