@@ -108,7 +108,7 @@ Projeto de assistente voltado para auxiliar pessoas que pretendem viajar, oferec
 | Preparação de Dados com Python: Bibliotecas Essenciais | [Visualizar](https://hermes.dio.me/certificates/cover/YYAQXXAG.jpg) |
 | Python Aplicado à Análise: Automação de Rotinas e Visualização | [Visualizar](https://hermes.dio.me/certificates/cover/BNHPNMEP.jpg) |
 | Fundamentos de Machine Learning | [Visualizar](https://hermes.dio.me/certificates/cover/50BCJKPG.jpg) |
-
+| Excel intermediário | [Visualizar](file:///C:/Users/Mateus/Downloads/273_mateusfreitas9887@gmail.com.pdf) | 
 ---
 
 ## 📈 Minha jornada de aprendizado
