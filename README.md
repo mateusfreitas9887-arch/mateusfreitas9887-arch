@@ -1,4 +1,3 @@
-
 # 👋 Olá, eu sou Mateus Freitas!
 
 <div align="center">
@@ -47,7 +46,6 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 ## 📚 Conhecimentos técnicos
 
 ### 🐍 Programação com Python
-
 - Fundamentos de programação.
 - Estruturas de dados.
 - Programação orientada a objetos.
@@ -56,18 +54,15 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 - Fundamentos de visualização de dados.
 
 ### 🗄️ Banco de dados
-
 - Fundamentos de banco de dados.
 - Linguagem SQL.
 - Conceitos de organização e manipulação de dados.
 
 ### 📊 Excel
-
 - Excel básico — concluído.
 - Excel intermediário — em andamento.
 
 ### 🤖 Inteligência Artificial
-
 - Fundamentos de Machine Learning.
 - Desenvolvimento de projetos com assistentes virtuais.
 - Aplicação de inteligência artificial em soluções práticas.
@@ -75,6 +70,14 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 ---
 
 ## 🚀 Projetos em destaque
+
+### 💰 Edu — Educador Financeiro com Inteligência Artificial
+
+Assistente virtual de educação financeira que explica conceitos de finanças pessoais de forma simples e didática, usando exemplos práticos e informações financeiras do usuário para apoiar a compreensão de gastos e produtos financeiros.
+
+**Tecnologias e conceitos:** Inteligência Artificial, Engenharia de Prompt e Base de Conhecimento.
+
+[![Repositório](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
 
 ### 💰 Detecção de Anomalias em Transações
 
@@ -98,17 +101,39 @@ Projeto de assistente voltado para auxiliar pessoas que pretendem viajar, oferec
 
 ### Digital Innovation One — DIO
 
-| Certificação | Certificado |
+A conta DIO apresenta **47 certificados**. A relação abaixo reúne os certificados identificados no currículo e os certificados adicionais visíveis na página da conta. Para consultar a relação completa e validar os documentos, acesse [Meus Certificados na DIO](https://web.dio.me/certificates).
+
+| Certificação | Comprovante |
 |---|---|
+| Accenture — Python para Análise e Automação de Dados | [DIO](https://web.dio.me/certificates) |
+| Construa seu Assistente Virtual com Inteligência Artificial | [DIO](https://web.dio.me/certificates) |
+| Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM | [DIO](https://web.dio.me/certificates) |
 | Onboarding + IA para Acelerar o Desenvolvimento | [Visualizar](https://hermes.dio.me/certificates/cover/X3EGDPX2.jpg) |
+| Entendendo as IAs Generativas | [DIO](https://web.dio.me/certificates) |
+| Visão Computacional | [DIO](https://web.dio.me/certificates) |
+| Processamento de Linguagem Natural | [DIO](https://web.dio.me/certificates) |
+| Algoritmos e Aprendizado de Máquina | [DIO](https://web.dio.me/certificates) |
+| Fundamentos de Machine Learning | [Visualizar](https://hermes.dio.me/certificates/cover/50BCJKPG.jpg) |
+| Detecção de Anomalias em Transações em Python | [DIO](https://web.dio.me/certificates) |
+| Boas Práticas, Testes e Otimização de Código em Python | [DIO](https://web.dio.me/certificates) |
+| Visualização Avançada de Dados com Python | [DIO](https://web.dio.me/certificates) |
+| Automação de Processos e Análises com Python | [DIO](https://web.dio.me/certificates) |
+| Python Aplicado à Análise: Automação de Rotinas e Visualização | [Visualizar](https://hermes.dio.me/certificates/cover/BNHPNMEP.jpg) |
+| Preparação de Dados com Python: Bibliotecas Essenciais | [Visualizar](https://hermes.dio.me/certificates/cover/YYAQXXAG.jpg) |
+| Processamento e Limpeza de Dados em Python | [DIO](https://web.dio.me/certificates) |
+| Bibliotecas Essenciais de Python para Análise de Dados | [DIO](https://web.dio.me/certificates) |
 | Fundamentos Essenciais de Python para Análise de Dados | [Visualizar](https://hermes.dio.me/certificates/cover/WBKCIRLQ.jpg) |
 | Manipulação de Dados com Estruturas Fundamentais em Python | [Visualizar](https://hermes.dio.me/certificates/cover/AXSUX87W.jpg) |
-| Programação Orientada a Objetos Aplicada à Análise de Dados | [Visualizar](https://hermes.dio.me/certificates/cover/JSTLEBKK.jpg) |
+| Tratamento de Exceções e Depuração de Código em Python | [DIO](https://web.dio.me/certificates) |
+| Trabalhando com Arquivos e Dados Externos em Python | [DIO](https://web.dio.me/certificates) |
 | Fundamentos de Banco de Dados e SQL | [Visualizar](https://hermes.dio.me/certificates/cover/XCF6VLBM.jpg) |
-| Preparação de Dados com Python: Bibliotecas Essenciais | [Visualizar](https://hermes.dio.me/certificates/cover/YYAQXXAG.jpg) |
-| Python Aplicado à Análise: Automação de Rotinas e Visualização | [Visualizar](https://hermes.dio.me/certificates/cover/BNHPNMEP.jpg) |
-| Fundamentos de Machine Learning | [Visualizar](https://hermes.dio.me/certificates/cover/50BCJKPG.jpg) |
-| Excel intermediário | [Visualizar] | 
+| Utilizando Microsoft Copilot para escrever consultas SQL | [DIO](https://web.dio.me/certificates) |
+| Introdução a Banco de Dados Relacionais | [DIO](https://web.dio.me/certificates) |
+| Programação Orientada a Objetos Aplicada à Análise de Dados | [Visualizar](https://hermes.dio.me/certificates/cover/JSTLEBKK.jpg) |
+
+### Outros estudos
+- Excel: Básico ao intermediário.
+
 ---
 
 ## 📈 Minha jornada de aprendizado
@@ -160,8 +185,6 @@ Projeto de assistente voltado para auxiliar pessoas que pretendem viajar, oferec
 </div>
 
 ---
-
-
 
 <div align="center">
 
