@@ -103,12 +103,12 @@ Seleção das certificações mais relevantes para meu foco profissional em **In
 |---|---|
 | Inteligência Artificial | [**Bradesco — Agentes de IA do Zero a Prática**](https://hermes.dio.me/certificates/X7YT2DLA.pdf) |
 | Inteligência Artificial | [Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP](https://hermes.dio.me/certificates/YQSKISLR.pdf) |
-| Inteligência Artificial | Criando Agentes de IA com CrewAI |
-| Python e Dados | **Accenture — Python para Análise e Automação de Dados** |
-| Python e Dados | Automação de Processos e Análises com Python |
+| Inteligência Artificial | [Criando Agentes de IA com CrewAI](https://hermes.dio.me/certificates/MDG72MD5.pdf) |
+| Python e Dados | [**Accenture — Python para Análise e Automação de Dados**](https://hermes.dio.me/certificates/3NTIUXKB.pdf) |
+| Python e Dados | [Automação de Processos e Análises com Python](https://hermes.dio.me/certificates/1VPKFELS.pdf) |
 | Python e Dados | Visualização Avançada de Dados com Python |
-| Banco de Dados | Fundamentos de Banco de Dados e SQL |
-| Machine Learning | Fundamentos de Machine Learning |
+| Banco de Dados | [Fundamentos de Banco de Dados e SQL](https://hermes.dio.me/certificates/XCF6VLBM.pdf) |
+| Machine Learning | [Fundamentos de Machine Learning](https://hermes.dio.me/certificates/50BCJKPG.pdf) |
 | Excel | **Excel — Curso Completo** |
 
 [![Ver todos os certificados na DIO](https://img.shields.io/badge/Ver_todos_os_certificados-DIO-6C2EB9?style=for-the-badge)](https://web.dio.me/certificates)
