@@ -101,8 +101,8 @@ Seleção das certificações mais relevantes para meu foco profissional em **In
 
 | Área | Certificação |
 |---|---|
-| Inteligência Artificial | **Bradesco — Agentes de IA do Zero a Prática** |
-| Inteligência Artificial | Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP |
+| Inteligência Artificial | [**Bradesco — Agentes de IA do Zero a Prática**](https://hermes.dio.me/certificates/X7YT2DLA.pdf) |
+| Inteligência Artificial | [Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP](https://hermes.dio.me/certificates/YQSKISLR.pdf) |
 | Inteligência Artificial | Criando Agentes de IA com CrewAI |
 | Python e Dados | **Accenture — Python para Análise e Automação de Dados** |
 | Python e Dados | Automação de Processos e Análises com Python |
