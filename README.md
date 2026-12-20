@@ -95,49 +95,23 @@ Assistente voltado a auxiliar pessoas que pretendem viajar, oferecendo frases em
 
 ---
 
-## 🎓 Certificações e cursos
+## 🎓 Principais certificações e cursos
 
-### Digital Innovation One — DIO
+Seleção das certificações mais relevantes para meu foco profissional em **Inteligência Artificial, Python, análise de dados, banco de dados e Excel**. Os demais certificados estão disponíveis no [meu perfil da DIO](https://web.dio.me/certificates).
 
-Meu perfil na DIO reúne **75 certificados**. Abaixo estão alguns dos principais cursos e formações relacionados às áreas em que venho desenvolvendo minha carreira. A lista completa e os comprovantes podem ser consultados em [Meus Certificados na DIO](https://web.dio.me/certificates).
+| Área | Certificação |
+|---|---|
+| Inteligência Artificial | **Bradesco — Agentes de IA do Zero a Prática** |
+| Inteligência Artificial | Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP |
+| Inteligência Artificial | Criando Agentes de IA com CrewAI |
+| Python e Dados | **Accenture — Python para Análise e Automação de Dados** |
+| Python e Dados | Automação de Processos e Análises com Python |
+| Python e Dados | Visualização Avançada de Dados com Python |
+| Banco de Dados | Fundamentos de Banco de Dados e SQL |
+| Machine Learning | Fundamentos de Machine Learning |
+| Excel | **Excel — Curso Completo** |
 
-#### Inteligência Artificial e agentes
-- Bradesco — Agentes de IA do Zero a Prática.
-- Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP.
-- Projeto Final: O Futuro do Banco Está Fora do Banco.
-- Preparando o Projeto Final: Construindo seu Próprio MCP em Python.
-- Automatizando Processos com IA: Automatize Tarefas Repetitivas com Agentes de IA.
-- Criando Agentes de IA com CrewAI.
-- Primeiros Passos: Criando seu Primeiro Agente com CrewAI.
-- Estrutura de Projetos com CrewAI.
-- Construa seu Assistente Virtual com Inteligência Artificial.
-- Entendendo as IAs Generativas.
-- Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM.
-
-#### Python e análise de dados
-- Accenture — Python para Análise e Automação de Dados.
-- Automação de Processos e Análises com Python.
-- Python Aplicado à Análise: Automação de Rotinas e Visualização.
-- Preparação de Dados com Python: Bibliotecas Essenciais.
-- Processamento e Limpeza de Dados em Python.
-- Bibliotecas Essenciais de Python para Análise de Dados.
-- Fundamentos Essenciais de Python para Análise de Dados.
-- Manipulação de Dados com Estruturas Fundamentais em Python.
-- Boas Práticas, Testes e Otimização de Código em Python.
-- Visualização Avançada de Dados com Python.
-- Detecção de Anomalias em Transações em Python.
-
-#### Banco de dados, SQL e Machine Learning
-- Fundamentos de Banco de Dados e SQL.
-- Introdução a Banco de Dados Relacionais.
-- Utilizando Microsoft Copilot para escrever consultas SQL.
-- Fundamentos de Machine Learning.
-- Algoritmos e Aprendizado de Máquina.
-- Visão Computacional.
-- Processamento de Linguagem Natural.
-
-### Microsoft Excel
-- **Excel — Curso Completo.**
+[![Ver todos os certificados na DIO](https://img.shields.io/badge/Ver_todos_os_certificados-DIO-6C2EB9?style=for-the-badge)](https://web.dio.me/certificates)
 
 ---
 
