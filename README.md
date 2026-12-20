@@ -106,7 +106,7 @@ Seleção das certificações mais relevantes para meu foco profissional em **In
 | Inteligência Artificial | [Criando Agentes de IA com CrewAI](https://hermes.dio.me/certificates/MDG72MD5.pdf) |
 | Python e Dados | [**Accenture — Python para Análise e Automação de Dados**](https://hermes.dio.me/certificates/3NTIUXKB.pdf) |
 | Python e Dados | [Automação de Processos e Análises com Python](https://hermes.dio.me/certificates/1VPKFELS.pdf) |
-| Python e Dados | Visualização Avançada de Dados com Python |
+| Python e Dados | [Visualização Avançada de Dados com Python](https://hermes.dio.me/certificates/AAUPJIG1.pdf) |
 | Banco de Dados | [Fundamentos de Banco de Dados e SQL](https://hermes.dio.me/certificates/XCF6VLBM.pdf) |
 | Machine Learning | [Fundamentos de Machine Learning](https://hermes.dio.me/certificates/50BCJKPG.pdf) |
 | Excel | **Excel — Curso Completo** |
