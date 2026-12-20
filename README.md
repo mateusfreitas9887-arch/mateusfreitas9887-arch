@@ -104,6 +104,7 @@ Seleção das certificações mais relevantes para meu foco profissional em **In
 | Inteligência Artificial | [**Bradesco — Agentes de IA do Zero a Prática**](https://hermes.dio.me/certificates/X7YT2DLA.pdf) |
 | Inteligência Artificial | [Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP](https://hermes.dio.me/certificates/YQSKISLR.pdf) |
 | Inteligência Artificial | [Criando Agentes de IA com CrewAI](https://hermes.dio.me/certificates/MDG72MD5.pdf) |
+| Inteligência Artificial | Simplifica Inteligência Artificial Express — Simplifica Treinamentos (8 horas) |
 | Python e Dados | [**Accenture — Python para Análise e Automação de Dados**](https://hermes.dio.me/certificates/3NTIUXKB.pdf) |
 | Python e Dados | [Automação de Processos e Análises com Python](https://hermes.dio.me/certificates/1VPKFELS.pdf) |
 | Python e Dados | [Visualização Avançada de Dados com Python](https://hermes.dio.me/certificates/AAUPJIG1.pdf) |
