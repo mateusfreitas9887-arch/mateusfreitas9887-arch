@@ -2,7 +2,7 @@
 
 <div align="center">
 
-### 🚀 Python | SQL | Data Analytics | Automation | AI
+### 🚀 Python | SQL | Data Analytics | Automation | Artificial Intelligence
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mateusfreitas9887-arch&color=blue&style=for-the-badge&label=VISITANTES)
 
@@ -12,18 +12,16 @@
 
 ## 👨‍💻 Sobre mim
 
-Estou iniciando minha trajetória profissional na área de tecnologia, com interesse em análise de dados, automação de processos e inteligência artificial.
+Estou em transição de carreira para a área de tecnologia, com interesse em análise de dados, automação de processos e inteligência artificial. Minha trajetória combina experiências em Psicologia e Arquitetura e Urbanismo com atuação em desenho técnico CAD e controle de qualidade industrial.
 
-Tenho conhecimentos em Python, SQL, banco de dados e Excel, além de certificações pela DIO em programação, manipulação de dados, automação e fundamentos de Machine Learning.
+Tenho desenvolvido conhecimentos em Python, SQL, Excel e Inteligência Artificial, aplicando esses recursos em projetos práticos e na resolução de problemas.
 
-Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habilidades e criar soluções que contribuam para resolver problemas do dia a dia.
-
-- 📊 Interesse em análise e automação de dados.
-- 🐍 Desenvolvimento de projetos utilizando Python.
-- 🗄️ Conhecimentos em banco de dados e SQL.
-- 🤖 Interesse em Inteligência Artificial e Machine Learning.
-- 📚 Atualmente estudando Excel intermediário.
-- 🎯 Em busca da minha primeira oportunidade na área de tecnologia.
+- 📊 Análise e organização de dados.
+- 🐍 Desenvolvimento e automação com Python.
+- 🗄️ Banco de dados e consultas SQL.
+- 📈 Excel para organização, tratamento e análise de informações.
+- 🤖 Inteligência Artificial, agentes e Machine Learning.
+- 🎯 Em busca de oportunidades para desenvolver minha carreira em tecnologia.
 
 ---
 
@@ -33,10 +31,10 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![AI](https://img.shields.io/badge/Inteligência_Artificial-7C3AED?style=for-the-badge)
+![Artificial Intelligence](https://img.shields.io/badge/Inteligência_Artificial-7C3AED?style=for-the-badge)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
 
 </div>
@@ -45,27 +43,27 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 
 ## 📚 Conhecimentos técnicos
 
-### 🐍 Programação com Python
-- Fundamentos de programação.
-- Estruturas de dados.
+### 🐍 Python
+- Fundamentos de programação e estruturas de dados.
 - Programação orientada a objetos.
-- Manipulação e preparação de dados.
-- Automação de rotinas.
-- Fundamentos de visualização de dados.
+- Manipulação, preparação e visualização de dados.
+- Automação de tarefas e processos.
 
-### 🗄️ Banco de dados
-- Fundamentos de banco de dados.
-- Linguagem SQL.
-- Conceitos de organização e manipulação de dados.
+### 🗄️ Banco de dados e SQL
+- Fundamentos de banco de dados relacionais.
+- Consultas SQL e manipulação de dados.
+- Organização e estruturação de informações.
 
-### 📊 Excel
-- Excel básico — concluído.
-- Excel intermediário — em andamento.
+### 📊 Microsoft Excel
+- Curso completo de Excel.
+- Organização e formatação de planilhas.
+- Fórmulas, funções e análise de dados.
 
 ### 🤖 Inteligência Artificial
 - Fundamentos de Machine Learning.
-- Desenvolvimento de projetos com assistentes virtuais.
-- Aplicação de inteligência artificial em soluções práticas.
+- Engenharia de Prompt e bases de conhecimento.
+- Desenvolvimento de assistentes e agentes de IA.
+- Conceitos de CrewAI e Model Context Protocol (MCP).
 
 ---
 
@@ -73,11 +71,11 @@ Busco aplicar meus conhecimentos em projetos práticos, desenvolver novas habili
 
 ### 💰 Edu — Educador Financeiro com Inteligência Artificial
 
-Assistente virtual de educação financeira que explica conceitos de finanças pessoais de forma simples e didática, usando exemplos práticos e informações financeiras do usuário para apoiar a compreensão de gastos e produtos financeiros.
+Assistente virtual de educação financeira que explica conceitos de finanças pessoais de forma simples e didática, utilizando exemplos práticos e informações financeiras do usuário para apoiar a compreensão de gastos e produtos financeiros.
 
 **Tecnologias e conceitos:** Inteligência Artificial, Engenharia de Prompt e Base de Conhecimento.
 
-[![Repositório](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
+[![Acessar Projeto](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
 
 ### 💰 Detecção de Anomalias em Transações
 
@@ -85,70 +83,76 @@ Projeto voltado ao estudo de transações financeiras e identificação de poss�
 
 **Tecnologias:** Python e Jupyter Notebook.
 
-[![Repositório](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
+[![Acessar Projeto](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
 
 ### ✈️ Guia Completo de Inglês para Viagem
 
-Projeto de assistente voltado para auxiliar pessoas que pretendem viajar, oferecendo frases em inglês e esclarecendo dúvidas relacionadas à comunicação durante viagens.
+Assistente voltado a auxiliar pessoas que pretendem viajar, oferecendo frases em inglês e esclarecendo dúvidas de comunicação durante viagens.
 
 **Tecnologias:** Python e Inteligência Artificial.
 
-[![Repositório](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
+[![Acessar Projeto](https://img.shields.io/badge/Acessar_Projeto-181717?style=for-the-badge&logo=github)](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
 
 ---
 
-## 🎓 Certificações
+## 🎓 Certificações e cursos
 
 ### Digital Innovation One — DIO
 
-A conta DIO apresenta **47 certificados**. A relação abaixo reúne os certificados identificados no currículo e os certificados adicionais visíveis na página da conta. Para consultar a relação completa e validar os documentos, acesse [Meus Certificados na DIO](https://web.dio.me/certificates).
+Meu perfil na DIO reúne **75 certificados**. Abaixo estão alguns dos principais cursos e formações relacionados às áreas em que venho desenvolvendo minha carreira. A lista completa e os comprovantes podem ser consultados em [Meus Certificados na DIO](https://web.dio.me/certificates).
 
-| Certificação | Comprovante |
-|---|---|
-| Accenture — Python para Análise e Automação de Dados | [DIO](https://web.dio.me/certificates) |
-| Construa seu Assistente Virtual com Inteligência Artificial | [DIO](https://web.dio.me/certificates) |
-| Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM | [DIO](https://web.dio.me/certificates) |
-| Onboarding + IA para Acelerar o Desenvolvimento | [Visualizar](https://hermes.dio.me/certificates/cover/X3EGDPX2.jpg) |
-| Entendendo as IAs Generativas | [DIO](https://web.dio.me/certificates) |
-| Visão Computacional | [DIO](https://web.dio.me/certificates) |
-| Processamento de Linguagem Natural | [DIO](https://web.dio.me/certificates) |
-| Algoritmos e Aprendizado de Máquina | [DIO](https://web.dio.me/certificates) |
-| Fundamentos de Machine Learning | [Visualizar](https://hermes.dio.me/certificates/cover/50BCJKPG.jpg) |
-| Detecção de Anomalias em Transações em Python | [DIO](https://web.dio.me/certificates) |
-| Boas Práticas, Testes e Otimização de Código em Python | [DIO](https://web.dio.me/certificates) |
-| Visualização Avançada de Dados com Python | [DIO](https://web.dio.me/certificates) |
-| Automação de Processos e Análises com Python | [DIO](https://web.dio.me/certificates) |
-| Python Aplicado à Análise: Automação de Rotinas e Visualização | [Visualizar](https://hermes.dio.me/certificates/cover/BNHPNMEP.jpg) |
-| Preparação de Dados com Python: Bibliotecas Essenciais | [Visualizar](https://hermes.dio.me/certificates/cover/YYAQXXAG.jpg) |
-| Processamento e Limpeza de Dados em Python | [DIO](https://web.dio.me/certificates) |
-| Bibliotecas Essenciais de Python para Análise de Dados | [DIO](https://web.dio.me/certificates) |
-| Fundamentos Essenciais de Python para Análise de Dados | [Visualizar](https://hermes.dio.me/certificates/cover/WBKCIRLQ.jpg) |
-| Manipulação de Dados com Estruturas Fundamentais em Python | [Visualizar](https://hermes.dio.me/certificates/cover/AXSUX87W.jpg) |
-| Tratamento de Exceções e Depuração de Código em Python | [DIO](https://web.dio.me/certificates) |
-| Trabalhando com Arquivos e Dados Externos em Python | [DIO](https://web.dio.me/certificates) |
-| Fundamentos de Banco de Dados e SQL | [Visualizar](https://hermes.dio.me/certificates/cover/XCF6VLBM.jpg) |
-| Utilizando Microsoft Copilot para escrever consultas SQL | [DIO](https://web.dio.me/certificates) |
-| Introdução a Banco de Dados Relacionais | [DIO](https://web.dio.me/certificates) |
-| Programação Orientada a Objetos Aplicada à Análise de Dados | [Visualizar](https://hermes.dio.me/certificates/cover/JSTLEBKK.jpg) |
+#### Inteligência Artificial e agentes
+- Bradesco — Agentes de IA do Zero a Prática.
+- Levando o Banco para Onde o Cliente Já Está: Um Agente Financeiro com MCP.
+- Projeto Final: O Futuro do Banco Está Fora do Banco.
+- Preparando o Projeto Final: Construindo seu Próprio MCP em Python.
+- Automatizando Processos com IA: Automatize Tarefas Repetitivas com Agentes de IA.
+- Criando Agentes de IA com CrewAI.
+- Primeiros Passos: Criando seu Primeiro Agente com CrewAI.
+- Estrutura de Projetos com CrewAI.
+- Construa seu Assistente Virtual com Inteligência Artificial.
+- Entendendo as IAs Generativas.
+- Treinando uma IA de Aprendizagem: Explore o Poder do NotebookLM.
 
-### Outros estudos
-- Excel: Básico ao intermediário.
+#### Python e análise de dados
+- Accenture — Python para Análise e Automação de Dados.
+- Automação de Processos e Análises com Python.
+- Python Aplicado à Análise: Automação de Rotinas e Visualização.
+- Preparação de Dados com Python: Bibliotecas Essenciais.
+- Processamento e Limpeza de Dados em Python.
+- Bibliotecas Essenciais de Python para Análise de Dados.
+- Fundamentos Essenciais de Python para Análise de Dados.
+- Manipulação de Dados com Estruturas Fundamentais em Python.
+- Boas Práticas, Testes e Otimização de Código em Python.
+- Visualização Avançada de Dados com Python.
+- Detecção de Anomalias em Transações em Python.
+
+#### Banco de dados, SQL e Machine Learning
+- Fundamentos de Banco de Dados e SQL.
+- Introdução a Banco de Dados Relacionais.
+- Utilizando Microsoft Copilot para escrever consultas SQL.
+- Fundamentos de Machine Learning.
+- Algoritmos e Aprendizado de Máquina.
+- Visão Computacional.
+- Processamento de Linguagem Natural.
+
+### Microsoft Excel
+- **Excel — Curso Completo.**
 
 ---
 
 ## 📈 Minha jornada de aprendizado
 
-- [x] Fundamentos de Python
-- [x] Estruturas de dados
-- [x] Programação orientada a objetos
-- [x] Fundamentos de banco de dados e SQL
-- [x] Manipulação e preparação de dados
-- [x] Automação de rotinas com Python
-- [x] Fundamentos de Machine Learning
-- [x] Excel básico
-- [ ] Excel intermediário
-- [ ] Desenvolvimento de novos projetos de portfólio
-- [ ] Aprofundamento em análise de dados
+- [x] Fundamentos de Python.
+- [x] Estruturas de dados e programação orientada a objetos.
+- [x] Fundamentos de banco de dados e SQL.
+- [x] Manipulação e preparação de dados.
+- [x] Automação de rotinas com Python.
+- [x] Fundamentos de Machine Learning.
+- [x] Curso completo de Excel.
+- [x] Desenvolvimento de projetos com Inteligência Artificial.
+- [ ] Desenvolvimento de novos projetos para o portfólio.
+- [ ] Aprofundamento em análise de dados e automação.
 
 ---
 
