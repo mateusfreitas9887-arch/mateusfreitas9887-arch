@@ -12,19 +12,11 @@
 
 ## 👨‍💻 Sobre mim
 
-Estou em transição de carreira para a área de tecnologia, com interesse em análise de dados, automação de processos e inteligência artificial. Minha trajetória combina experiências em Psicologia e Arquitetura e Urbanismo com atuação em desenho técnico CAD e controle de qualidade industrial.
+Profissional em transição de carreira para a área de tecnologia, com 5 anos e 8 meses de experiência no mercado de alimentos, atuando como Operador de Carnes.
 
-Tenho desenvolvido conhecimentos em Python, SQL, Excel e Inteligência Artificial, aplicando esses recursos em projetos práticos e na resolução de problemas.
+Atualmente, estou direcionando meus estudos para Python, SQL, Excel, análise de dados, automação de processos e inteligência artificial.
 
-- 📊 Análise e organização de dados.
-- 🐍 Desenvolvimento e automação com Python.
-- 🗄️ Banco de dados e consultas SQL.
-- 📈 Excel para organização, tratamento e análise de informações.
-- 🤖 Inteligência Artificial, agentes e Machine Learning.
-- 🎯 Em busca de oportunidades para desenvolver minha carreira em tecnologia.
-
----
-
+Tenho interesse em desenvolver soluções tecnológicas, aplicar meus conhecimentos em projetos práticos e construir uma carreira na área de tecnologia.
 ## 🛠️ Tecnologias e ferramentas
 
 <div align="left">
