@@ -1,31 +1,16 @@
+[README.md](https://github.com/user-attachments/files/36823040/README.md)
 # 👋 Hey, I'm Mateus Freitas!
 
-\<div align="center">
+![Typing introduction](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights)
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights)!" />
-
-\<br/>
-
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1D4ED8,100:7C3AED&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,50:1D4ED8,100:7C3AED\&height=3)" width="100%"/>
-
-\<a href="[https://github.com/mateusfreitas9887-arch](https://github.com/mateusfreitas9887-arch)">
-\<img src="[https://img.shields.io/badge/GitHub-Mateus%20Freitas-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Mateus%20Freitas-181717?style=flat-square\&logo=github)"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/mateus-freitas-145448445](https://www.linkedin.com/in/mateus-freitas-145448445)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)"/>
-\</a>
-
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Mateus%20Freitas-181717?style=flat-square&logo=github)](https://github.com/mateusfreitas9887-arch)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mateus-freitas-145448445)
 
 ---
 
 ## 🚀 My Journey in Technology
 
-\<div align="center">
-
-\<img src="./assets/mateus-journey-timeline.svg" width="100%" alt="Mateus Freitas technology journey timeline"/>
-
-\</div>
+![Mateus Freitas technology journey timeline](./assets/mateus-journey-timeline.svg)
 
 ## 👨‍💻 About Me
 
@@ -36,7 +21,6 @@ My professional background has helped me develop important skills in organizatio
 Currently, I'm focused on expanding my technical knowledge through practical projects, continuous learning and experimentation.
 
 **Areas I'm exploring:**
-
 - Python programming and data manipulation.
 - SQL and relational databases.
 - Data Analytics and exploratory data analysis.
@@ -50,28 +34,24 @@ My goal is to turn curiosity into knowledge and knowledge into useful technologi
 
 ## 🛠️ Technologies & Tools
 
-\<div align="center">
+**Programming languages**
 
-**Programming Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)"/>
+**Data & development tools**
 
-\<br/>\<br/>
-
-**Data & Development Tools**
-
-\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,postgres,git,github,vscode,jupyter](https://skillicons.dev/icons?i=mysql,sqlite,postgres,git,github,vscode,jupyter)"/>
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=black)"/>
-
-\</div>
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 
 ---
 
@@ -90,26 +70,17 @@ A machine learning project focused on identifying potentially fraudulent credit 
 - Data preparation and handling of imbalanced datasets.
 - Comparison of classification models.
 - Evaluation using Precision, Recall and F1-score.
-- XGBoost F1-score: **0.8482** for the fraud class.
+- Reported XGBoost F1-score: **0.8482** for the fraud class.
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
-
----
 
 ### 💰 Fin — Financial Education Assistant
 
 **Python · SQLite · Artificial Intelligence**
 
-An educational financial assistant designed to make financial knowledge more accessible.
-
-- Structured financial knowledge base.
-- SQLite database.
-- Interactive question-and-answer experience.
-- Financial education concepts.
+An educational financial assistant designed to make financial knowledge more accessible, supported by a structured knowledge base and an interactive question-and-answer experience.
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/Assistente-financeiro-Fin-)
-
----
 
 ### 🤖 Edu — AI Financial Educator
 
@@ -118,8 +89,6 @@ An educational financial assistant designed to make financial knowledge more acc
 An AI-oriented educational project focused on explaining financial concepts through accessible language and practical examples.
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
-
----
 
 ### 💬 Financial Chat
 
@@ -134,21 +103,15 @@ An interactive financial chat prototype exploring banking information and financ
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/chat-financeiro)
 
----
-
 ### 📚 Personal Finance & Planning Guide
 
 An educational resource covering personal finance, financial planning and money management.
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Finan-as-Pessoais-e-Planejamento-Financeiro)
 
----
-
 ### ✈️ English Travel Guide
 
-A practical learning resource for beginners studying English for international travel.
-
-Topics include airports, hotels, restaurants, transportation and everyday communication.
+A practical learning resource for beginners studying English for international travel, including airports, hotels, restaurants, transportation and everyday communication.
 
 [View project on GitHub →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
 
@@ -159,7 +122,6 @@ Topics include airports, hotels, restaurants, transportation and everyday commun
 I'm continuously developing my technical knowledge through courses, practical activities and technology programs.
 
 Some learning highlights include:
-
 - Bradesco — AI Agents from Zero to Practice.
 - Accenture — Python for Data Analysis and Automation.
 - Creating AI Agents with CrewAI.
@@ -169,21 +131,13 @@ Some learning highlights include:
 - Financial Agent with MCP.
 - Excel and data organization.
 
-\<div align="center">
-
-\<a href="[https://web.dio.me/certificates](https://web.dio.me/certificates)">
-\<img src="[https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square&logo=graduation-cap](https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square\&logo=graduation-cap)"/>
-\</a>
-
-\</div>
+[![DIO Certificates](https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square)](https://web.dio.me/certificates)
 
 ---
 
 ## 🧠 Beyond Code
 
 I believe professional growth involves both technical and interpersonal development.
-
-**Professional skills:**
 
 - Analytical thinking and problem-solving.
 - Organization and time management.
@@ -200,36 +154,19 @@ I believe professional growth involves both technical and interpersonal developm
 
 ## 📈 GitHub Analytics
 
-\<div align="center">
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch\&theme=tokyo-night\&hide_border=true\&area=true)"/>
-
-\</div>
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch&theme=tokyo-night&hide_border=true&area=true)
 
 ---
 
 ## 🤝 Let's Connect!
 
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mateus-freitas-145448445)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mateusfreitas9887-arch)
 
-\<a href="[https://www.linkedin.com/in/mateus-freitas-145448445](https://www.linkedin.com/in/mateus-freitas-145448445)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://github.com/mateusfreitas9887-arch](https://github.com/mateusfreitas9887-arch)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+every+day.;Building+with+purpose.;Turning+curiosity+into+solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Learning+every+day.;Building+with+purpose.;Turning+curiosity+into+solutions)."/>
-
-**"Every project is an opportunity to learn something new."**
+*“Every project is an opportunity to learn something new.”*
 
 ⭐ Thanks for visiting my profile!
-
-\</div>
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:7C3AED\&height=100\&section=footer)" width="100%"/>
