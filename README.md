@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights!" />
 
 <br/>
 
@@ -28,14 +28,14 @@ Currently, I'm focused on building my career in technology through practical pro
 
 **My main areas of interest:**
 
-- 🐍 Python programming and data manipulation.
-- 📊 Data Analytics and exploratory data analysis.
-- 🗄️ SQL and relational databases.
-- 📈 Excel and data organization.
-- 🤖 Artificial Intelligence and Machine Learning.
-- ⚙️ Automation and intelligent assistants.
+- Python programming and data manipulation.
+- Data Analytics and exploratory data analysis.
+- SQL and relational databases.
+- Excel and data organization.
+- Artificial Intelligence and Machine Learning.
+- Process automation and intelligent assistants.
 
-My goal is to transform data into meaningful insights and create practical solutions to real-world problems.
+**My goal:** transform data into meaningful insights and create practical solutions to real-world problems.
 
 ---
 
@@ -43,15 +43,7 @@ My goal is to transform data into meaningful insights and create practical solut
 
 <div align="center">
 
-**Programming & Data**
-
-<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,postgres" />
-
-<br/><br/>
-
-**Development & Productivity**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" />
+<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,postgres,git,github,vscode,jupyter"/>
 
 <br/><br/>
 
@@ -68,108 +60,83 @@ My goal is to transform data into meaningful insights and create practical solut
 
 ---
 
-## 💻 Featured Projects
+## 🚀 Projects & Innovation
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Explore+my+work;Data+%7C+Python+%7C+Artificial+Intelligence;Building+solutions+through+technology"/>
-
-<br/>
-
-<a href="https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es">
-<img src="./assets/01-fraud-detection.gif" width="31%" alt="Fraud Detection — Machine Learning"/>
-</a>
-<a href="https://github.com/mateusfreitas9887-arch/Assistente-financeiro-Fin-">
-<img src="./assets/02-fin-assistant.gif" width="31%" alt="Fin — Financial Assistant"/>
-</a>
-<a href="https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro">
-<img src="./assets/03-edu-ai.gif" width="31%" alt="Edu — AI Financial Educator"/>
+<a href="https://github.com/mateusfreitas9887-arch?tab=repositories">
+<img src="./assets/projects-overview.gif" width="85%" alt="Animated overview of Mateus's technology projects"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/mateusfreitas9887-arch/chat-financeiro">
-<img src="./assets/04-financial-chat.gif" width="31%" alt="Financial Chat"/>
-</a>
-<a href="https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Finan-as-Pessoais-e-Planejamento-Financeiro">
-<img src="./assets/05-financial-guide.gif" width="31%" alt="Personal Finance Guide"/>
-</a>
-<a href="https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem">
-<img src="./assets/06-english-travel.gif" width="31%" alt="English Travel Guide"/>
-</a>
-
-<br/><br/>
-
-<sub>Click on any project image to explore its repository.</sub>
+<sub>Explore my work in Python, Data Analytics, Artificial Intelligence and Automation.</sub>
 
 </div>
 
-### 📊 01. Fraud Detection — Machine Learning
+### Featured Projects
 
-**Python · Pandas · Scikit-learn · XGBoost**
+**01. 📊 Fraud Detection — Machine Learning**
 
-A machine learning project focused on identifying potentially fraudulent credit card transactions.
+Python · Pandas · Scikit-learn · XGBoost
 
-- Analysis of 284,807 transactions.
-- Exploratory Data Analysis (EDA).
-- Handling imbalanced datasets.
-- Comparison of classification models.
-- Evaluation using Precision, Recall and F1-score.
+Machine learning project focused on identifying potentially fraudulent credit card transactions.
+
+- 284,807 transactions analyzed.
+- Exploratory Data Analysis.
+- Imbalanced dataset handling.
+- Classification model comparison.
 - XGBoost F1-score: **0.8482** for the fraud class.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
 
-### 💰 02. Fin — Financial Education Assistant
+---
 
-**Python · SQLite · Artificial Intelligence**
+**02. 💰 Fin — Financial Education Assistant**
 
-An educational financial assistant developed to provide accessible financial information through an interactive experience.
+Python · SQLite · Artificial Intelligence
 
-- Financial knowledge base.
-- SQLite database.
-- Interactive question-and-answer experience.
-- Financial education concepts.
-- Responsible responses and information limitations.
+An educational financial assistant with a structured knowledge base and interactive question-and-answer experience.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/Assistente-financeiro-Fin-)
 
-### 🤖 03. Edu — AI Financial Educator
+---
 
-**Artificial Intelligence · Prompt Engineering**
+**03. 🤖 Edu — AI Financial Educator**
+
+Artificial Intelligence · Prompt Engineering
 
 An AI-powered educational assistant designed to explain financial concepts through accessible language and practical examples.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
 
-### 💬 04. Financial Chat — Banking Assistant
+---
 
-**AI · MCP · Financial Data**
+**04. 💬 Financial Chat — Banking Assistant**
 
-An interactive financial chat prototype exploring banking information through fictional financial data.
+AI · MCP · Financial Data
 
-- Account balances and transactions.
-- Spending categories.
-- Financial data exploration.
-- MCP integration concepts.
-- Pluggy documentation exploration.
+An interactive financial chat prototype exploring account information, transactions, spending categories and MCP integration concepts.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/chat-financeiro)
 
-### 📚 05. Personal Finance & Planning Guide
+---
 
-**Financial Education · Organization · Research**
+**05. 📚 Personal Finance & Planning Guide**
 
-A structured educational resource covering personal finance, financial planning, and money management.
+Financial Education · Organization
+
+A structured educational resource covering personal finance, financial planning and money management.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Finan-as-Pessoais-e-Planejamento-Financeiro)
 
-### ✈️ 06. English Travel Guide
+---
 
-**Educational Content · English Learning**
+**06. ✈️ English Travel Guide**
 
-A practical learning resource for beginners who want to communicate in English during international trips.
+Educational Content · English Learning
 
-Topics include airports, hotels, restaurants, transportation, shopping, and everyday communication.
+A practical resource for beginners learning English for international travel, including airports, hotels, restaurants and everyday communication.
 
 [Explore repository →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
 
@@ -181,21 +148,19 @@ My learning journey includes **47 DIO certificates**, covering different areas o
 
 Some highlights:
 
-| Area | Course / Certification |
-|---|---|
-| Artificial Intelligence | Bradesco — AI Agents from Zero to Practice |
-| Python | Accenture — Python for Data Analysis and Automation |
-| AI Agents | Creating AI Agents with CrewAI |
-| Databases | Database Fundamentals and SQL |
-| Machine Learning | Machine Learning Fundamentals |
-| Data | Advanced Data Visualization with Python |
-| AI & Integration | Financial Agent with MCP |
-| Excel | Complete Excel Course |
+- Bradesco — AI Agents from Zero to Practice.
+- Accenture — Python for Data Analysis and Automation.
+- Creating AI Agents with CrewAI.
+- Database Fundamentals and SQL.
+- Machine Learning Fundamentals.
+- Advanced Data Visualization with Python.
+- Financial Agent with MCP.
+- Complete Excel Course.
 
 <div align="center">
 
 <a href="https://web.dio.me/certificates">
-<img src="https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square"/>
 </a>
 
 </div>
@@ -221,8 +186,6 @@ Some highlights:
 
 I believe professional development goes beyond technical knowledge.
 
-Some skills developed throughout my professional and learning journey:
-
 - Analytical thinking and problem-solving.
 - Organization and time management.
 - Teamwork and communication.
@@ -232,9 +195,9 @@ Some skills developed throughout my professional and learning journey:
 
 **Education:** High School Diploma — E.E.F. e M. Professor Paulo Ayrton (2019).
 
-**English:** A1 — currently developing reading, listening, and communication skills.
+**English:** A1 — currently developing reading, listening and communication skills.
 
-**Career goal:** My first professional opportunity in technology, particularly in Data Analysis, Python, SQL, and related areas.
+**Career goal:** My first professional opportunity in technology, particularly in Data Analysis, Python, SQL and related areas.
 
 ---
 
