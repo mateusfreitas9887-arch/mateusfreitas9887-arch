@@ -1,248 +1,235 @@
 # 👋 Hey, I'm Mateus Freitas!
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights!" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Data+Analytics;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Automation;Turning+Data+into+Insights)!" />
 
-<br/>
+\<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1D4ED8,100:7C3AED&height=3" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1D4ED8,100:7C3AED&height=3](https://capsule-render.vercel.app/api?type=rect\&color=0:0F172A,50:1D4ED8,100:7C3AED\&height=3)" width="100%"/>
 
-<img src="https://komarev.com/ghpvc/?username=mateusfreitas9887-arch&style=flat-square&color=2563EB&label=PROFILE+VIEWS"/>
+\<a href="[https://github.com/mateusfreitas9887-arch](https://github.com/mateusfreitas9887-arch)">
+\<img src="[https://img.shields.io/badge/GitHub-Mateus%20Freitas-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Mateus%20Freitas-181717?style=flat-square\&logo=github)"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/mateus-freitas-145448445](https://www.linkedin.com/in/mateus-freitas-145448445)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)"/>
+\</a>
 
-<a href="https://github.com/mateusfreitas9887-arch?tab=followers">
-<img src="https://img.shields.io/github/followers/mateusfreitas9887-arch?style=flat-square&color=2563EB&label=Followers"/>
-</a>
-
-</div>
+\</div>
 
 ---
 
-## 🚀 About Me
+## 🚀 My Journey in Technology
 
-I'm **Mateus Gomes de Freitas**, an aspiring Data Analyst passionate about technology, data, automation, and Artificial Intelligence.
+\<div align="center">
 
-I bring 5 years and 8 months of professional experience in the food industry, where I developed valuable skills in organization, communication, teamwork, adaptability, and problem-solving.
+\<img src="./assets/mateus-journey-timeline.svg" width="100%" alt="Mateus Freitas technology journey timeline"/>
 
-Currently, I'm focused on building my career in technology through practical projects and continuous learning.
+\</div>
 
-**My main areas of interest:**
+## 👨‍💻 About Me
+
+I'm **Mateus Gomes de Freitas**, an aspiring Data Analyst passionate about technology, programming, data and Artificial Intelligence.
+
+My professional background has helped me develop important skills in organization, communication, teamwork, adaptability and problem-solving.
+
+Currently, I'm focused on expanding my technical knowledge through practical projects, continuous learning and experimentation.
+
+**Areas I'm exploring:**
 
 - Python programming and data manipulation.
-- Data Analytics and exploratory data analysis.
 - SQL and relational databases.
-- Excel and data organization.
-- Artificial Intelligence and Machine Learning.
-- Process automation and intelligent assistants.
+- Data Analytics and exploratory data analysis.
+- Machine Learning fundamentals.
+- Artificial Intelligence and intelligent assistants.
+- Automation and practical software solutions.
 
-**My goal:** transform data into meaningful insights and create practical solutions to real-world problems.
-
----
-
-## 🧰 Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,mysql,sqlite,postgres,git,github,vscode,jupyter"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black"/>
-<img src="https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square"/>
-
-</div>
+My goal is to turn curiosity into knowledge and knowledge into useful technological solutions.
 
 ---
 
-## 🚀 Projects & Innovation
+## 🛠️ Technologies & Tools
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/mateusfreitas9887-arch?tab=repositories">
-<img src="./assets/projects-overview.gif" width="85%" alt="Animated overview of Mateus's technology projects"/>
-</a>
+**Programming Languages**
 
-<br/>
+\<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)"/>
 
-<sub>Explore my work in Python, Data Analytics, Artificial Intelligence and Automation.</sub>
+\<br/>\<br/>
 
-</div>
+**Data & Development Tools**
 
-### Featured Projects
+\<img src="[https://skillicons.dev/icons?i=mysql,sqlite,postgres,git,github,vscode,jupyter](https://skillicons.dev/icons?i=mysql,sqlite,postgres,git,github,vscode,jupyter)"/>
 
-**01. 📊 Fraud Detection — Machine Learning**
+\<br/>\<br/>
 
-Python · Pandas · Scikit-learn · XGBoost
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square\&logo=googlecolab\&logoColor=black)"/>
 
-Machine learning project focused on identifying potentially fraudulent credit card transactions.
+\</div>
 
-- 284,807 transactions analyzed.
-- Exploratory Data Analysis.
-- Imbalanced dataset handling.
-- Classification model comparison.
+---
+
+## 💻 Projects & Practical Experience
+
+My projects represent my learning journey, combining programming, data analysis, automation and Artificial Intelligence.
+
+### 📊 Fraud Detection — Machine Learning
+
+**Python · Pandas · Scikit-learn · XGBoost**
+
+A machine learning project focused on identifying potentially fraudulent credit card transactions.
+
+- Analysis of 284,807 transactions.
+- Exploratory Data Analysis (EDA).
+- Data preparation and handling of imbalanced datasets.
+- Comparison of classification models.
+- Evaluation using Precision, Recall and F1-score.
 - XGBoost F1-score: **0.8482** for the fraud class.
 
-[Explore repository →](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/detec-o-anomalias-transa-es)
 
 ---
 
-**02. 💰 Fin — Financial Education Assistant**
+### 💰 Fin — Financial Education Assistant
 
-Python · SQLite · Artificial Intelligence
+**Python · SQLite · Artificial Intelligence**
 
-An educational financial assistant with a structured knowledge base and interactive question-and-answer experience.
+An educational financial assistant designed to make financial knowledge more accessible.
 
-[Explore repository →](https://github.com/mateusfreitas9887-arch/Assistente-financeiro-Fin-)
+- Structured financial knowledge base.
+- SQLite database.
+- Interactive question-and-answer experience.
+- Financial education concepts.
 
----
-
-**03. 🤖 Edu — AI Financial Educator**
-
-Artificial Intelligence · Prompt Engineering
-
-An AI-powered educational assistant designed to explain financial concepts through accessible language and practical examples.
-
-[Explore repository →](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/Assistente-financeiro-Fin-)
 
 ---
 
-**04. 💬 Financial Chat — Banking Assistant**
+### 🤖 Edu — AI Financial Educator
 
-AI · MCP · Financial Data
+**Artificial Intelligence · Prompt Engineering**
 
-An interactive financial chat prototype exploring account information, transactions, spending categories and MCP integration concepts.
+An AI-oriented educational project focused on explaining financial concepts through accessible language and practical examples.
 
-[Explore repository →](https://github.com/mateusfreitas9887-arch/chat-financeiro)
-
----
-
-**05. 📚 Personal Finance & Planning Guide**
-
-Financial Education · Organization
-
-A structured educational resource covering personal finance, financial planning and money management.
-
-[Explore repository →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Finan-as-Pessoais-e-Planejamento-Financeiro)
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/dio-lab-bia-do-futuro)
 
 ---
 
-**06. ✈️ English Travel Guide**
+### 💬 Financial Chat
 
-Educational Content · English Learning
+**Artificial Intelligence · Financial Data · MCP Concepts**
 
-A practical resource for beginners learning English for international travel, including airports, hotels, restaurants and everyday communication.
+An interactive financial chat prototype exploring banking information and financial data.
 
-[Explore repository →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
+- Account and transaction information.
+- Spending categories.
+- Financial data exploration.
+- MCP and integration concepts.
+
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/chat-financeiro)
+
+---
+
+### 📚 Personal Finance & Planning Guide
+
+An educational resource covering personal finance, financial planning and money management.
+
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Finan-as-Pessoais-e-Planejamento-Financeiro)
+
+---
+
+### ✈️ English Travel Guide
+
+A practical learning resource for beginners studying English for international travel.
+
+Topics include airports, hotels, restaurants, transportation and everyday communication.
+
+[View project on GitHub →](https://github.com/mateusfreitas9887-arch/Guia-Completo-de-Ingl-s-para-Viagem)
 
 ---
 
 ## 📜 Certifications & Continuous Learning
 
-My learning journey includes **47 DIO certificates**, covering different areas of technology.
+I'm continuously developing my technical knowledge through courses, practical activities and technology programs.
 
-Some highlights:
+Some learning highlights include:
 
 - Bradesco — AI Agents from Zero to Practice.
 - Accenture — Python for Data Analysis and Automation.
 - Creating AI Agents with CrewAI.
 - Database Fundamentals and SQL.
 - Machine Learning Fundamentals.
-- Advanced Data Visualization with Python.
+- Data Visualization with Python.
 - Financial Agent with MCP.
-- Complete Excel Course.
+- Excel and data organization.
 
-<div align="center">
+\<div align="center">
 
-<a href="https://web.dio.me/certificates">
-<img src="https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square"/>
-</a>
+\<a href="[https://web.dio.me/certificates](https://web.dio.me/certificates)">
+\<img src="[https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square&logo=graduation-cap](https://img.shields.io/badge/VIEW_CERTIFICATES-DIO-7C3AED?style=flat-square\&logo=graduation-cap)"/>
+\</a>
 
-</div>
-
----
-
-## 🎯 My Learning Roadmap
-
-- [x] Python fundamentals and programming logic.
-- [x] Object-oriented programming fundamentals.
-- [x] SQL and relational databases.
-- [x] Data manipulation and preparation.
-- [x] Python automation.
-- [x] Machine Learning fundamentals.
-- [x] Artificial Intelligence projects.
-- [ ] Expand my Data Analytics portfolio.
-- [ ] Deepen SQL and data visualization skills.
-- [ ] Develop more advanced analytical projects.
+\</div>
 
 ---
 
-## 🌱 Beyond Technology
+## 🧠 Beyond Code
 
-I believe professional development goes beyond technical knowledge.
+I believe professional growth involves both technical and interpersonal development.
+
+**Professional skills:**
 
 - Analytical thinking and problem-solving.
 - Organization and time management.
-- Teamwork and communication.
+- Communication and teamwork.
 - Proactivity and adaptability.
 - Continuous learning and autonomy.
 - Attention to detail.
 
-**Education:** High School Diploma — E.E.F. e M. Professor Paulo Ayrton (2019).
-
 **English:** A1 — currently developing reading, listening and communication skills.
 
-**Career goal:** My first professional opportunity in technology, particularly in Data Analysis, Python, SQL and related areas.
+**Career objective:** Build a professional career in technology, with particular interest in Data Analytics, Python, SQL and Artificial Intelligence.
 
 ---
 
 ## 📈 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=mateusfreitas9887-arch\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch&layout=compact&theme=tokyonight&hide_border=true"/>
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mateusfreitas9887-arch\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch&theme=tokyo-night&hide_border=true&area=true"/>
+\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=mateusfreitas9887-arch\&theme=tokyo-night\&hide_border=true\&area=true)"/>
 
-</div>
+\</div>
 
 ---
 
 ## 🤝 Let's Connect!
 
-<div align="center">
+\<div align="center">
 
-<a href="https://www.linkedin.com/in/mateus-freitas-145448445">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+\<a href="[https://www.linkedin.com/in/mateus-freitas-145448445](https://www.linkedin.com/in/mateus-freitas-145448445)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<a href="mailto:mateusfreitas9887@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+\<a href="[https://github.com/mateusfreitas9887-arch](https://github.com/mateusfreitas9887-arch)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<a href="https://github.com/mateusfreitas9887-arch">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<br/>\<br/>
 
-<br/><br/>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+every+day.;Building+with+purpose.;Turning+curiosity+into+solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=550\&lines=Learning+every+day.;Building+with+purpose.;Turning+curiosity+into+solutions)."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Learning+every+day.;Building+with+purpose.;Turning+curiosity+into+solutions."/>
-
-<br/>
-
-**"Every dataset tells a story. My goal is to discover it."**
+**"Every project is an opportunity to learn something new."**
 
 ⭐ Thanks for visiting my profile!
 
-</div>
+\</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=100&section=footer" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:7C3AED&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:7C3AED\&height=100\&section=footer)" width="100%"/>
